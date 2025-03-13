@@ -207,7 +207,7 @@ async function getCurrentTab() {
 }
 
 // 导出
-exportButton.onclick = importButton.onclick = async function () {
+exportButton.onclick = async function () {
     let exportData = await chrome.storage.local.get(null)
     if (!exportData) {
         return;
