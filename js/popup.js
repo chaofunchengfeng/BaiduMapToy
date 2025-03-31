@@ -270,5 +270,7 @@ importButton.onclick = function () {
 
 function getDateString() {
     let date = new Date();
-    return "" + date.getFullYear() + (date.getMonth() + 1) + date.getDate();
+    let month = date.getMonth();
+    let day = date.getDate();
+    return "" + date.getFullYear() + (month < 9 ? "0" : "") + (month + 1) + (day < 10 ? "0" : "") + day;
 }
