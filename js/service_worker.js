@@ -1,4 +1,5 @@
 import {defaultOptions} from '/js/defaultOptions.js';
+import {isBaiduMapUrl} from '/js/baiduMapUrl.js';
 
 //
 let pointMap = {};
@@ -25,7 +26,7 @@ chrome.storage.local.get("options", (items) => {
 //     pointMap = {};
 //
 //     // 刷新页面
-//     if (tab && tab.url && (tab.url.startsWith("https://map.baidu.com/") || tab.url.startsWith("https://ditu.baidu.com/"))) {
+//     if (isBaiduMapUrl(tab?.url)) {
 //         void chrome.tabs.reload(tab.id);
 //     }
 // });
@@ -113,7 +114,7 @@ async function markPointList(pointList, tab) {
 // 监听标签页url更新
 chrome.tabs.onUpdated.addListener(async function (tabId, changeInfo, tab) {
     let url = changeInfo.url;
-    if (!url || (!url.startsWith("https://map.baidu.com/") && !url.startsWith("https://ditu.baidu.com/"))) {
+    if (!isBaiduMapUrl(url)) {
         return;
     }
     console.log(url);

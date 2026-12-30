@@ -1,4 +1,5 @@
 import {defaultOptions} from '/js/defaultOptions.js';
+import {isBaiduMapUrl} from '/js/baiduMapUrl.js';
 
 //
 let isMaxPanoMapCheck = document.getElementById('isMaxPanoMap');
@@ -176,7 +177,7 @@ async function updateTab() {
     let tab = await getCurrentTab();
 
     // 刷新页面
-    if (tab && tab.url && (tab.url.startsWith("https://map.baidu.com/") || tab.url.startsWith("https://ditu.baidu.com/"))) {
+    if (isBaiduMapUrl(tab?.url)) {
         void chrome.tabs.reload(tab.id);
     }
 }

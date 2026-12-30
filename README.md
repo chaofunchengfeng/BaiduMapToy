@@ -2,7 +2,7 @@
 
 A Chrome extension(mv3) for [Baidu Map https://map.baidu.com/](https://map.baidu.com/)
 
-百度地图Chrome扩展（mv3）
+百度地图 Chrome 扩展（MV3），支持 [map.baidu.com](https://map.baidu.com/)、[maps.baidu.com](https://maps.baidu.com/) 和 [ditu.baidu.com](https://ditu.baidu.com/)。
 
 查看全景（街景）后，自动在地图标注全景位置，以便知晓哪里被查看过。即：全景查看的历史记录在地图上显示。
 

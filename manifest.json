@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_extensionName__",
   "description": "__MSG_extensionDescription__",
-  "version": "2.0.1",
+  "version": "2.1.0",
   "default_locale": "zh_CN",
   "icons": {
     "16": "images/icon-16.png",
@@ -31,6 +31,7 @@
     {
       "matches": [
         "https://map.baidu.com/*",
+        "https://maps.baidu.com/*",
         "https://ditu.baidu.com/*"
       ],
       "js": [
@@ -52,11 +53,13 @@
   ],
   "host_permissions": [
     "https://map.baidu.com/*",
+    "https://maps.baidu.com/*",
     "https://ditu.baidu.com/*"
   ],
   "externally_connectable": {
     "matches": [
       "https://map.baidu.com/*",
+      "https://maps.baidu.com/*",
       "https://ditu.baidu.com/*"
     ]
   },
