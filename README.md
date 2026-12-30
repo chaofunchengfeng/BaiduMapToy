@@ -33,6 +33,12 @@ A Chrome extension(mv3) for [Baidu Map https://map.baidu.com/](https://map.baidu
 
 ## 更新日志
 
+### v2.1
+
+*20261230*
+
+1. 支持 maps.baidu.com
+
 ### v2.0
 
 *20250112*
